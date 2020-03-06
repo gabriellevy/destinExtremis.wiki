@@ -12,3 +12,4 @@
 #### [Romains](Romains)
 #### [Ultralibéraux](Ultralibéraux)
 #### [Conquistadors](Conquistadors)
+#### [Cathares](Cathares)
