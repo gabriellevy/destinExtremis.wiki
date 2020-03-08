@@ -1,2 +1,3 @@
-1. phase de sélection de faction à l'adolescence (pas forcément finalisée) (=> inclut de base les factions principales ??)
+1. phase de sélection de faction à l'adolescence
+* quelques effets successifs pour chacune des universités de coterie dans laquelle passera le joueur => faire un genre de sélectionneur d'événement probable pour chacune de ces phases
 * Exemple de formule d'association : (nb de caracs communes)/(nb total de caracs de la coterie) - (nb de caracs opposées)/(nb total de caracs négatives de coteries)
