@@ -4,7 +4,7 @@ Ajouter des événements d'université pour toutes les factions avec si possible
 * Accident à l'entrainement corps à corps dans les fosses. +1 blessure tirée au hasard.
 -> ajouter un commentaire ork du genre "Quand tu seras un vrai ork ça r'poussera !"
 -> bonus à devenir un ork quand on a une blessure
--> faire une fonciton de génération de blessure légère dans PbSante avec comme contenant : borgne, boîteux, Cicatrice au visage, 
+-> faire une fonciton de génération de blessure légère dans PbSante avec comme contenant : borgne, boîteux, Cicatrice au visage, doigt coupé, oreille coupée => avec éventuellement perte d'une compétence "beau" voire gain de "laid"
 
 
 
