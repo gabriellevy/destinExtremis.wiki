@@ -3,6 +3,7 @@ Ajouter des événements d'université pour toutes les factions avec si possible
 
 
 ### phase de sélection de faction à l'adolescence
+* compléter les traits compatibles et incompatibles envers les factions
 * Exemple de formule d'association : (nb de caracs communes)/(nb total de caracs de la coterie) - (nb de caracs opposées)/(nb total de caracs négatives de coteries)
 
 #### Orks
