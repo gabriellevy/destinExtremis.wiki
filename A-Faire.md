@@ -1,5 +1,5 @@
 ### phase d'université 
-Ajouter des événements d'université pour toutes les factions avec si possible des effets à long terme
+Ajouter des événements d'université pour toutes les factions avec si possible des effets à long terme => au moins cinq par faction sinon les retirer des factions intégrées
 
 
 ### phase de sélection de faction à l'adolescence
