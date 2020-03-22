@@ -7,3 +7,6 @@ Ajouter des événements d'université pour toutes les factions avec si possible
 
 #### Orks
 * -> bonus à devenir un ork quand on a une blessure
+
+#### Installation
+* tirer le quartier ou commence à vivre le perso. Au hasard (-> plutôt selon une formule d'attractivité selon le quartier et les caracs) sauf si il est déjà d'une coterie, alors bien plus de chances d'aller dans ce quartier
