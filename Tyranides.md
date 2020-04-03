@@ -14,6 +14,12 @@ On sera d'autant plus utile à la secte qu'on s'infiltre dans les hautes sphère
 * + trait ambitieux
 * politicien +1
 
+#### Séduction
+Pour répandre la contamination tyranide la meilleure méthode est la séduction et la copulation qui permet de prendre le contrôle des personnes visées et de produiree des enfants génétiquement de plus en plus tyranides. Cette classe très spéciale vous est enseignée par un maître séducteur dans les bars de la ville.
+* + charmeur
+* + sournois
+?? tendance au viol aussi ?
+
 ### Caracs compatibles
 * sens du groupe
 * sournoiserie
