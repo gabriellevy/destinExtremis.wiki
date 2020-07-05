@@ -3,7 +3,7 @@ https://github.com/gabriellevy/TLMContreTLMCoutume/wiki/Templiers
 
 ### Féodalisme et titres de noblesse
 
-####nouvelle carac des templiers : C_TITRE_NOBLESSE avec valeurs : 
+#### nouvelle carac des templiers : C_TITRE_NOBLESSE avec valeurs : 
  * DUC
  * COMTE
  * BARON
