@@ -1,4 +1,4 @@
 [A Faire](A-Faire)
 
-wiki du contexte du destin : 
+wiki du contexte d'Extremis : 
 [Extremis](https://github.com/gabriellevy/TLMContreTLMCoutume/wiki)
